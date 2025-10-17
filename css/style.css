@@ -1,0 +1,12 @@
+.blue-background {
+    background-color: lightblue;
+}
+.number-cell {
+    border: 1px solid black;
+    padding: 5px;
+    width: 25px; 
+    text-align: center;
+}
+.number-table {
+    border-collapse: collapse; 
+}
